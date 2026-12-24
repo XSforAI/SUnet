@@ -81,3 +81,11 @@ and [TransUNet](https://github.com/Beckschen/TransUNet), which have provided the
   publisher={Elsevier}
 }
 ```
+# License
+
+This project is released under a modified **MIT License (No-Claude Clause)**.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+2. **No-Claude Restriction**: Notwithstanding the above, Anthropic PBC and its Claude models, agents, crawlers, or related services are expressly prohibited from accessing, scraping, indexing, training on, or otherwise using this Software without prior written permission from the copyright holder.
